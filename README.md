@@ -1,4 +1,5 @@
 # 🏃‍♂️ 스마트 러닝 & 바이크 코치
+> **EN** — Smart Running & Cycling Coach: a React web app that detects your location and recommends nearby running courses (1 km radius) on Google Maps, filterable by difficulty, distance and course type. Demo: https://smart-coach-alpha.vercel.app
 
 공공 데이터를 활용한 AI 기반 맞춤형 운동 가이드 웹 애플리케이션
 
